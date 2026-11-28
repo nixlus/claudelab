@@ -1,0 +1,15 @@
+{
+  "name": "claudelab",
+  "description": "Local session memory for Claude Code: records exchanges, recalls relevant history from disk on demand, and offers optional bounded RAM acceleration.",
+  "version": "0.1.0",
+  "author": {
+    "name": "nixlus"
+  },
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "sessions",
+    "local",
+    "recall"
+  ]
+}

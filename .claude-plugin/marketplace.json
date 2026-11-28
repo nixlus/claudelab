@@ -1,0 +1,17 @@
+{
+  "name": "claudelab",
+  "owner": {
+    "name": "nixlus"
+  },
+  "metadata": {
+    "description": "Local memory plugin for Claude Code: records exchanges, recalls relevant history from disk, optional bounded RAM acceleration."
+  },
+  "plugins": [
+    {
+      "name": "claudelab",
+      "version": "0.1.0",
+      "source": "./",
+      "description": "Local session memory: on-demand disk recall, optional RAM cache capped at five sessions."
+    }
+  ]
+}
