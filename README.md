@@ -17,7 +17,7 @@ A free and local session-memory plugin for Claude Code. Records what you wrote a
 
 ```bash
 # Add this repository as a local marketplace
-claude plugin marketplace add https://github.com/YOUR_USERNAME/claudelab
+claude plugin marketplace add https://github.com/nixlus/claudelab
 
 # Install
 claude plugin install claudelab@claudelab
@@ -30,7 +30,7 @@ claude plugin install claudelab@claudelab
 Or load for this session only (no install):
 
 ```bash
-claude --plugin-dir /path/to/claudelab
+claude --plugin-dir "$HOME/.claude/plugins/claudelab"
 ```
 
 ## Memory Policy
