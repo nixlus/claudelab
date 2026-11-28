@@ -21,16 +21,6 @@ claude plugin marketplace add https://github.com/nixlus/claudelab
 
 # Install
 claude plugin install claudelab@claudelab
-
-# Reload plugins and open the plugin panel
-/reload-plugins
-/plugin
-```
-
-Or load for this session only (no install):
-
-```bash
-claude --plugin-dir "$HOME/.claude/plugins/claudelab"
 ```
 
 ## Memory Policy
@@ -41,26 +31,14 @@ claude --plugin-dir "$HOME/.claude/plugins/claudelab"
 - After a refusal, the disk-backed memory system is still used — nothing stops.
 - The RAM cache holds at most five sessions (current + up to four past). At 80%+ memory usage, all other sessions are evicted. Below 16 GB RAM, no full RAM cache is built.
 
-## Commands
-
-```bash
-# Record a prompt (normally triggered by hook)
-printf '%s' '{"session_id":"my-session","prompt":"your question"}' \
-  | node src/claudelab.js user-prompt
-
-# Record an assistant answer (normally triggered by hook)
-printf '%s' '{"session_id":"my-session","last_assistant_message":"the answer"}' \
-  | node src/claudelab.js stop
-
-# Search past sessions
-node src/claudelab.js recall "kubernetes deploy"
-```
-
-For isolated testing: `CLAUDELAB_HOME=/tmp/test-dir node src/claudelab.js ...`
-
 ## Data Location
 
 All session data is stored locally under `~/.claude/plugins/claudelab/sessions/`.
+
+## Author
+
+- Telegram: [@nixlus](https://t.me/nixlus)
+- TikTok: [@nixlus1](https://www.tiktok.com/@nixlus1)
 
 ## License
 
